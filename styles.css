@@ -129,6 +129,7 @@ p { margin: 0 0 18px; max-width: 64ch; }
   border-radius: 999px;
   background: var(--accent);
   color: var(--accent-ink);
+  font-family: inherit;
   font-size: 14px;
   font-weight: 650;
   text-decoration: none;
@@ -215,6 +216,120 @@ p { margin: 0 0 18px; max-width: 64ch; }
 .trip { padding: 28px 0; border-top: 1px solid var(--line); }
 .trip:first-child { border-top: 0; padding-top: 8px; }
 .trip p:last-child { margin-bottom: 0; }
+
+/* Resume page */
+.resume-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 8px 48px;
+  margin-top: 8px;
+}
+.resume-col { min-width: 0; }
+.resume-col section { padding: 22px 0; border-top: 1px solid var(--line); }
+.resume-col section:first-child { border-top: 0; padding-top: 8px; }
+.resume-item { padding: 18px 0 4px; }
+.resume-item:first-child { padding-top: 8px; }
+.resume-item-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+.resume-dates {
+  font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.resume-org {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 2px 0 8px;
+}
+.resume-item ul { margin: 8px 0 0; }
+.resume-item li {
+  position: relative;
+  padding-left: 16px;
+  margin: 0 0 8px;
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+.resume-item li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--muted);
+}
+.resume-item li:last-child { margin-bottom: 0; }
+.resume-item > p { font-size: 14.5px; }
+.resume-item .resume-org { font-size: 14px; }
+.resume-group { margin-top: 18px; }
+.resume-group:first-of-type { margin-top: 8px; }
+.resume-group h3 {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+.resume-col .chips { margin-top: 0; }
+.resume-worklink { margin-top: 24px; }
+.resume-worklink a { text-decoration: underline; text-underline-offset: 2px; }
+.resume-contact {
+  font-size: 14px;
+  color: var(--muted);
+  margin: -8px 0 18px;
+}
+.resume-contact a { text-decoration: underline; text-underline-offset: 2px; }
+.resume-hero { padding: 72px 0 40px; }
+.resume-hero + .section { padding-top: 40px; }
+
+@media (max-width: 760px) {
+  .resume-grid { grid-template-columns: 1fr; gap: 0; }
+}
+
+@page { size: Letter; margin: 0.5in; }
+
+@media print {
+  :root, :root[data-theme="dark"] {
+    --bg: #fff;
+    --surface: #fff;
+    --text: #111;
+    --muted: #444;
+    --line: #bbb;
+    --accent: #2E373B;
+    --header-bg: #fff;
+  }
+  body { background: #fff !important; color: #111 !important; }
+  .site-header, footer, .hero-actions, .resume-worklink { display: none !important; }
+  .wrap { max-width: none; padding: 0; }
+  main { padding: 0; }
+  .hero { padding: 0 0 16px; }
+  .hero h1 { font-size: 30px; }
+  .hero .lede { font-size: 11pt; color: #333; }
+  .hero h1 { font-size: 26px; }
+  .hero .lede { font-size: 10.5pt; }
+  .hero .lede, .section p { max-width: none; }
+  .resume-contact { font-size: 10.5pt; margin: -6px 0 12px; }
+  .section { padding: 8px 0 0; border-top: 1px solid var(--line); margin-top: 8px; }
+  h2 { break-after: avoid; }
+  .resume-grid { grid-template-columns: 1fr; gap: 0; }
+  .resume-col section { padding: 16px 0 12px; }
+  .resume-col section:first-child { padding-top: 0; }
+  .resume-item { padding: 8px 0 1px; }
+  .resume-item:first-child { padding-top: 0; }
+  .resume-item-head { flex-direction: row; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px; }
+  .resume-item li { font-size: 9.5pt; line-height: 1.35; margin-bottom: 4px; }
+  .resume-item p { text-wrap: balance; }
+  .resume-item > p, .resume-item .resume-org { font-size: 9.5pt; }
+  .resume-group { margin-top: 10px; }
+  .resume-group h3 { font-size: 9.5pt; }
+  .chip { font-size: 9pt; padding: 3px 7px; }
+  .resume-dates { font-size: 8.5pt; }
+  a { color: inherit; text-decoration: none; }
+}
 
 footer {
   border-top: 1px solid var(--line);

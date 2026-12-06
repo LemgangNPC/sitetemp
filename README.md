@@ -10,6 +10,8 @@ A small static personal site built with plain HTML, CSS, and JavaScript. It has 
 - `making.html` — what I'm working on
 - `gallery.html` — photo gallery
 - `travel.html` — trips
+- `resume.html` — resume page
+- `resume.pdf` — print-ready PDF of the resume
 
 ## View it locally
 
