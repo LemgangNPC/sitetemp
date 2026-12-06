@@ -3,175 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A small personal website about making things and learning every day.">
-  <meta name="theme-color" content="#f5f3ed">
-  <title>My Corner of the Web</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --paper: #f5f3ed;
-      --surface: #fbfaf6;
-      --ink: #232620;
-      --muted: #62665e;
-      --line: #d9d8cf;
-      --accent: #a3422f;
-      --max-width: 880px;
-    }
-
-    * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.65;
-    }
-
-    a { color: inherit; }
-    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-
-    .page {
-      width: min(var(--max-width), calc(100% - 40px));
-      margin: 0 auto;
-    }
-
-    .topbar {
-      min-height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .wordmark {
-      color: var(--muted);
-      font-size: .76rem;
-      font-weight: 700;
-      letter-spacing: .14em;
-      text-decoration: none;
-      text-transform: uppercase;
-    }
-
-    nav { display: flex; gap: 22px; }
-    nav a { color: var(--muted); font-size: .9rem; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-    nav a:hover { color: var(--accent); }
-
-    .intro { padding: clamp(72px, 13vw, 132px) 0 76px; }
-
-    .eyebrow {
-      margin: 0 0 18px;
-      color: var(--accent);
-      font-size: .76rem;
-      font-weight: 700;
-      letter-spacing: .15em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      max-width: 760px;
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(3.2rem, 9vw, 6.7rem);
-      font-weight: 400;
-      letter-spacing: -.065em;
-      line-height: .98;
-      text-wrap: balance;
-    }
-
-    .intro-copy {
-      max-width: 480px;
-      margin: 28px 0 0;
-      color: var(--muted);
-      font-size: clamp(1.05rem, 2vw, 1.2rem);
-    }
-
-    .sections { border-top: 1px solid var(--line); }
-
-    .section-row {
-      display: grid;
-      grid-template-columns: 190px 1fr;
-      gap: 32px;
-      padding: 30px 0 34px;
-      border-bottom: 1px solid var(--line);
-      scroll-margin-top: 24px;
-    }
-
-    h2 {
-      margin: 4px 0 0;
-      font-size: .82rem;
-      font-weight: 700;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-    }
-
-    .section-row p {
-      max-width: 560px;
-      margin: 0;
-      color: var(--muted);
-      font-size: 1.04rem;
-    }
-
-    footer {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 22px 0 36px;
-      color: var(--muted);
-      font-size: .82rem;
-    }
-
-    @media (max-width: 620px) {
-      .page { width: min(var(--max-width), calc(100% - 32px)); }
-      .topbar { min-height: 68px; }
-      nav { gap: 14px; }
-      nav a { font-size: .82rem; }
-      .section-row { grid-template-columns: 1fr; gap: 10px; padding: 24px 0 28px; }
-      footer { flex-direction: column; gap: 4px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-    }
-  </style>
+  <title>Christian Haugen</title>
+  <meta name="description" content="Christian Haugen — networking technician, tinkerer, and collector of cheap watches and old cars.">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="page">
-    <header class="topbar">
-      <a class="wordmark" href="#top">My corner</a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#now">What I'm working on</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">Christian Haugen <span>· Minnesota</span></a>
+      <nav aria-label="Main">
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="making.html">Making</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="travel.html">Travel</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main id="top">
-      <section class="intro" aria-labelledby="page-title">
-        <p class="eyebrow">A small corner of the web</p>
-        <h1 id="page-title">I like to make things.</h1>
-        <p class="intro-copy">A place to share what I'm making and what I'm learning along the way.</p>
+  <main>
+    <div class="wrap">
+      <section class="hero">
+        <p class="kicker">Networking · Electronics · Cars</p>
+        <h1>Christian Haugen</h1>
+        <p class="lede">I tinker, I fix, and I keep things running — from a home server I've grown for almost a decade to a 2000 Honda Insight that refuses to leave me.</p>
+        <div class="hero-actions">
+          <a class="btn" href="work.html">See what I've done</a>
+          <a class="btn ghost" href="gallery.html">Look around</a>
+        </div>
       </section>
 
-      <div class="sections">
-        <section class="section-row" id="about" aria-labelledby="about-title">
-          <h2 id="about-title">About me</h2>
-          <p>I like to make things, explore ideas, and turn what I learn into something useful.</p>
-        </section>
+      <section class="section" aria-labelledby="here">
+        <h2 id="here">What's here</h2>
+        <p class="lede">Five pages, mostly so I have somewhere to put the things I build and the places I go.</p>
+        <ul class="acts">
+          <li><a class="act" href="about.html"><span class="num">01</span><span><span class="t">About me</span><span class="d">Who I am and what I'm into.</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="act" href="work.html"><span class="num">02</span><span><span class="t">What I've done</span><span class="d">The home server, the cars, the printer.</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="act" href="making.html"><span class="num">03</span><span><span class="t">What I'm looking to make</span><span class="d">Right now: FPV drones.</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="act" href="gallery.html"><span class="num">04</span><span><span class="t">Content gallery</span><span class="d">Photos, in collections.</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="act" href="travel.html"><span class="num">05</span><span><span class="t">Travel</span><span class="d">The Hills and Valleys road trips.</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
 
-        <section class="section-row" id="now" aria-labelledby="now-title">
-          <h2 id="now-title">What I'm working on</h2>
-          <p>I'm learning something new every day. I'll add current projects here as I build them.</p>
-        </section>
-      </div>
-    </main>
-
-    <footer>
-      <span>Made with plain HTML and CSS.</span>
-      <span>Update this page whenever you like.</span>
-    </footer>
-  </div>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Christian Haugen</span>
+      <span>Minnesota</span>
+    </div>
+  </footer>
 </body>
 </html>
